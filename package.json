@@ -1,0 +1,13 @@
+{
+  "name": "vitaju-exceptionguard-marketdemo",
+  "version": "0.1.0-local",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test demo.test.mjs",
+    "demo": "node demo.mjs --local-test"
+  }
+}

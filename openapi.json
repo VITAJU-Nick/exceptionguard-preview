@@ -1,0 +1,437 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "VITAJU ExceptionGuard — Synthetic Sample Demo (local candidate)",
+    "version": "0.1.0-local",
+    "description": "Fixed educational synthetic examples only. No customer reports, file uploads, credentials, free text or query parameters. No scanner, approval, or production deployment decision. API.market may log full requests and responses; never send sensitive information. This spec is a local draft, not a deployed service."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8789",
+      "description": "Explicit local-test only. Do not import as a remotely reachable origin; no public gateway configured."
+    }
+  ],
+  "paths": {
+    "/v1/demo/normalized": {
+      "get": {
+        "operationId": "show_normalized",
+        "summary": "Show fixed synthetic normalized case",
+        "description": "No parameters and no request body. Response 200 represents successful retrieval of an example, not deployment approval.",
+        "responses": {
+          "200": {
+            "description": "Synthetic case only",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Sample"
+                },
+                "example": {
+                  "product": "ExceptionGuard Market Demo",
+                  "version": "0.1.0-local",
+                  "mode": "SYNTHETIC_SAMPLE_ONLY",
+                  "case": "normalized",
+                  "status": "UNVERIFIED",
+                  "code": "NORMALIZED_LOCAL_ONLY",
+                  "synthetic": true,
+                  "canAuthorizeDeployment": false,
+                  "note": "Fixed synthetic example; not a security decision."
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/demo/ambiguous": {
+      "get": {
+        "operationId": "show_ambiguous",
+        "summary": "Show fixed synthetic ambiguous case",
+        "description": "No parameters and no request body. Response 200 represents successful retrieval of an example, not deployment approval.",
+        "responses": {
+          "200": {
+            "description": "Synthetic case only",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Sample"
+                },
+                "example": {
+                  "product": "ExceptionGuard Market Demo",
+                  "version": "0.1.0-local",
+                  "mode": "SYNTHETIC_SAMPLE_ONLY",
+                  "case": "ambiguous",
+                  "status": "UNKNOWN",
+                  "code": "INCOMPLETE_OR_AMBIGUOUS_REPORT",
+                  "synthetic": true,
+                  "canAuthorizeDeployment": false,
+                  "note": "Fixed synthetic example; not a security decision."
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/demo/rejected": {
+      "get": {
+        "operationId": "show_rejected",
+        "summary": "Show fixed synthetic rejected case",
+        "description": "No parameters and no request body. Response 200 represents successful retrieval of an example, not deployment approval.",
+        "responses": {
+          "200": {
+            "description": "Synthetic case only",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Sample"
+                },
+                "example": {
+                  "product": "ExceptionGuard Market Demo",
+                  "version": "0.1.0-local",
+                  "mode": "SYNTHETIC_SAMPLE_ONLY",
+                  "case": "rejected",
+                  "status": "REJECT",
+                  "code": "REPORT_LIMIT_EXAMPLE",
+                  "synthetic": true,
+                  "canAuthorizeDeployment": false,
+                  "note": "Fixed synthetic example; not a security decision."
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Fixed non-reflecting error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Sample": {
+        "type": "object",
+        "required": [
+          "product",
+          "version",
+          "mode",
+          "case",
+          "status",
+          "code",
+          "synthetic",
+          "canAuthorizeDeployment",
+          "note"
+        ],
+        "properties": {
+          "product": {
+            "type": "string",
+            "enum": [
+              "ExceptionGuard Market Demo"
+            ]
+          },
+          "version": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "SYNTHETIC_SAMPLE_ONLY"
+            ]
+          },
+          "case": {
+            "type": "string",
+            "enum": [
+              "normalized",
+              "ambiguous",
+              "rejected"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "UNVERIFIED",
+              "UNKNOWN",
+              "REJECT"
+            ]
+          },
+          "code": {
+            "type": "string"
+          },
+          "synthetic": {
+            "type": "boolean",
+            "enum": [
+              true
+            ]
+          },
+          "canAuthorizeDeployment": {
+            "type": "boolean",
+            "enum": [
+              false
+            ]
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "rawFindingCount": {
+                "type": "integer"
+              },
+              "normalizedRows": {
+                "type": "integer"
+              },
+              "unknownRows": {
+                "type": "integer"
+              }
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "error",
+          "mode",
+          "canAuthorizeDeployment"
+        ],
+        "properties": {
+          "error": {
+            "type": "object",
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              }
+            }
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "SYNTHETIC_SAMPLE_ONLY"
+            ]
+          },
+          "canAuthorizeDeployment": {
+            "type": "boolean",
+            "enum": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  }
+}

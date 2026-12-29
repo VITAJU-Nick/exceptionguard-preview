@@ -1,0 +1,12 @@
+# Default-deny candidate: include only explicitly reviewed synthetic files.
+*
+!/.gitignore
+!/README.md
+!/FAQ.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/demo.mjs
+!/demo.test.mjs
+!/openapi.json
+!/package.json
+# Do not add raw reports, credentials, user data, or private planning documents.
