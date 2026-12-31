@@ -36,3 +36,12 @@ HTTP 200 means the example was retrieved. **Every response returns `canAuthorize
 We want to learn whether report triage currently creates repeat manual work and whether clearly separating ambiguous versus unverified reports helps. Please use only synthetic examples. Never send actual scan reports, company details, package names/paths, source code, credentials, personal data, or real vulnerability findings. Do not publish security incident information.
 
 See [FAQ](FAQ.md), [contribution notes](CONTRIBUTING.md), and [security reporting](SECURITY.md). Free to view, download and run locally for evaluation. No broader commercial-use or redistribution license is granted beyond applicable GitHub terms; all rights reserved.
+
+
+## VITAJU product catalogue and current feedback
+
+- [Explore all twelve VITAJU Guard previews](https://github.com/VITAJU-Nick/VITAJU-Nick#vitaju--guard-series).
+- [Read the existing synthetic example](README.md). This is a documentation illustration, not a live API or customer result.
+- [Share workflow feedback or documentation issues](https://github.com/VITAJU-Nick/exceptionguard-preview/issues). This is the current GitHub feedback route, superseding any earlier proposed or conditional route above.
+
+Feedback is voluntary: tell us what workflow you would want to review and what outcome would help. Use invented examples only; never share customer records, private configurations, credentials or personal information.
